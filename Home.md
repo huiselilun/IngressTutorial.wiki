@@ -30,11 +30,11 @@ ap的基本获取请参阅http://ingresscn.com/wiki/action-portalints
 
 XMP炸塔占portal是最基本的。但对于新人我们不建议挑战高级塔，道具和XM都会吃不消，更容易造成废了半天劲打不掉一个res就拿不到一丁点ap！（对，一定要至少打掉一个脚才有ap！）那么hack敌军塔是个很好的升级方法，每个塔每4个小时可以hack4次，就是400ap~帝都现在蓝军人数和活动范围都很大，遍地是蓝portal，所以次方法拿经验同时还能收集不少道具是非常划算的。【你hack它两天就等于它饿了两天。你赚足AP和道具，再回头打它个残血portal~这笔账，你们都懂的算啦：） 】如果你周围绿色portal多，也不用担心，多hack出key连field！经验大大滴。**Key是消耗品**，用一个少一个，因此我们建议，在连不成field的情况下，大家尽量留着key~一次多赚ap（也就是经验）。
 # 关于recharge
-当本方他能量不满时就可以进行recharge操作，但条件是（1）你能够的到那个portal或者有那个portal的key；（2）你的XM够充一次。每次充能有10点AP可拿。Portal能来那个不足引起的原因（1）自然衰减，这是游戏设定的没法改变；（2）被敌方攻击。在个人成就里有个recharge和guardian奖章都必须通过此操作才能拿到。
+当本方他能量不满时就可以进行recharge操作，但条件是（1）你能够的到那个portal或者有那个portal的key；（2）你的XM够充一次。每次充能有10点AP可拿。Portal能量不足引起的原因（1）自然衰减，这是游戏设定的没法改变；（2）被敌方攻击。在个人成就里有个recharge和guardian奖章都必须通过此操作才能拿到。
 # 关于Mod
 每个portal都有四个mod可以加，一个玩家最多加两个mod。Mod是用来增加portal状态的。现在一一讲解每种mod的用途，其中一些有common，rare， very rare之分，从common，rare到very rare表示其作用越明显。Portal shield用来增加portal的防御能力，敌方攻击时就会减少一定的伤害。Link amp增加portal能link的距离。Heat sink减少hack portal的冷却时间。Multi-hack增加portal在过热之前的hack次数。Force amp增加portal攻击敌方玩家的伤害程度。Turret增加portal攻击敌方玩家的频率。一般作防御的portal mod状态时两个shield+force amp+turret，hack比较多就多加multi-hack。
 # 关于link
-能进行link必须具备以下条件：（1）需要link的两个portal必须八个角全满；（2）必须够到link出发点的portal；（3）必须有被link的portal的key；（4）link出发点的portal的可link距离必须大于两个portal之间的距离； （5）有link操作需要的XM； （6）没有其他link的阻挡。(7) 一个Portal可以链出8条Link，链入无上限。
+能进行link必须具备以下条件：（1）需要link的两个portal必须八个角全满；（2）必须够到link出发点的portal；（3）必须有被link的portal的key；（4）link出发点的portal的可link距离必须大于两个portal之间的距离； （5）有link操作需要的XM； （6）没有其他link的阻挡。(7) 一个Portal可以连出8条Link，连入无上限。
 
 **注意，portal key是消耗品，创建完一条link就会用掉一个key。**
 
@@ -42,23 +42,23 @@ XMP炸塔占portal是最基本的。但对于新人我们不建议挑战高级�
 
 等级	最远距离
 
-1	160米
+1       160米
 
-1.5	810米
+1.5       810米
 
-2	2.56公里
+2       2.56公里
 
-3	12.96公里
+3       12.96公里
 
-4	40.96公里
+4       40.96公里
 
-5	100公里
+5       100公里
 
-6	207.36公里
+6       207.36公里
 
-7	384.16公里
+7       384.16公里
 
-8	655.36公里
+8       655.36公里
 
 # 关于field
 当三个portal之间的三条link全部建立时就会形成一个field。处于field里面的portal不能进行link操作，但是field顶点的portal可以向field里进行link（即field里的portal作为目标portal）。所以四个portal就可以最多连成四个field了，建立link的顺序非常重要，要好好规划哦!
@@ -68,34 +68,63 @@ XMP炸塔占portal是最基本的。但对于新人我们不建议挑战高级�
 # 关于翻墙
 
 # 附录：
-装备名称	用途
-Resonator	放置于据点内，为据点注满能量，每个据点最多可放置八个共振器。
-Portal Shield	放置于据点内，为据点提升防御力，每个据点最多可放置四个防护盾。
-Portal Key	连接据点的道具，亦可以遥距充电（Remote Recharge）。
-XMP Burster	用作攻击敌方据点的道具，等级越高，杀伤力越大。
-Ultra Strike　　	用作攻击敌方据点的道具，范围小，杀伤力比XMP大，可以拆除Portal Shield。
-Media	内藏暗号的视频，部分为Report。成功解密后可输入密码换领（Redeem）道具。
-Power Cube	可存储 XM 作应急用，以免攻击敌方据点期间 XM 耗尽。
-ADA Refactor	用以将绿色据点转蓝，转换后会中断据点现存的链接，惟不能赚取任何 AP。
-Jarvis Virus	用以将蓝色据点转绿，转换后会中断据点现存的链接，惟不能赚取任何 AP。
-Force amp	增加portal攻击力（2倍）。
-Turret	提升据点攻击敌方玩家的机会率。
-Heat sink	缩短入侵据点获取道具的等待时间（默认为五分钟）。
-Multi-hack	增加入侵据点次数（默认为每四小时最多四次）。
-Link amp	提升连接邻近据点的距离，使玩家可连接更远的据点。
-Capsule　　	用来存放道具，也可以用来当作特务间彼此批量传输道具的用途
+装备名称       用途
+
+Resonator       放置于据点内，为据点注满能量，每个据点最多可放置八个共振器。
+
+Portal Shield       放置于据点内，为据点提升防御力，每个据点最多可放置四个防护盾。
+
+Portal Key       连接据点的道具，亦可以遥距充电（Remote Recharge）。
+
+XMP Burster       用作攻击敌方据点的道具，等级越高，杀伤力越大。
+
+Ultra Strike       用作攻击敌方据点的道具，范围小，杀伤力比XMP大，可以拆除Portal Shield。
+
+Media       内藏暗号的视频，部分为Report。成功解密后可输入密码换领（Redeem）道具。
+
+Power Cube       可存储 XM 作应急用，以免攻击敌方据点期间 XM 耗尽。
+
+ADA Refactor       用以将绿色据点转蓝，转换后会中断据点现存的链接，惟不能赚取任何 AP。
+
+Jarvis Virus       用以将蓝色据点转绿，转换后会中断据点现存的链接，惟不能赚取任何 AP。
+
+Force amp       增加portal攻击力（2倍）。
+
+Turret       提升据点攻击敌方玩家的机会率。
+
+Heat sink       缩短入侵据点获取道具的等待时间（默认为五分钟）。
+
+Multi-hack       增加入侵据点次数（默认为每四小时最多四次）。
+
+Link amp       提升连接邻近据点的距离，使玩家可连接更远的据点。
+
+Capsule       用来存放道具，也可以用来当作特务间彼此批量传输道具的用途
+
 # AP（经验值）获取：
 ap是固定值，不会因为物品等级高低、link距离长短，field的面积和mu多少而改变。
-活动	AP 增长
-放置一个共振器	125
-摧毁一个共振器	75
-创建一个连接	313
-摧毁一个连接	187
-创建一个控制场	1250
-摧毁一个控制场	750
-放置一个防护盾	125
-放置第八个共振器	250
-占领一个据点	500
-入侵敌方据点一次	100
-为据点充电一次	10
-升级同伴的共振器	65
+
+活动       AP 增长
+
+放置一个共振器       125
+
+摧毁一个共振器       75
+
+创建一个连接       313
+
+摧毁一个连接       187
+
+创建一个控制场       1250
+
+摧毁一个控制场       750
+
+放置一个防护盾       125
+
+放置第八个共振器       250
+
+占领一个据点       500
+
+入侵敌方据点一次       100
+
+为据点充电一次       10
+
+升级同伴的共振器       65
