@@ -62,8 +62,16 @@ XMP炸塔占portal是最基本的。但对于新人我们不建议挑战高级�
 
 # 关于field
 当三个portal之间的三条link全部建立时就会形成一个field。处于field里面的portal不能进行link操作，但是field顶点的portal可以向field里进行link（即field里的portal作为目标portal）。所以四个portal就可以最多连成四个field了，建立link的顺序非常重要，要好好规划哦!
-# 关于使用ultra 
+# 关于使用ultra
+Ultra strike 是用来专门摧毁敌方mod（sheild和turrent）的工具，使用方法和XMP相似，可以续能释放，但是攻击范围十分有限，所以使用Ultra strike摧毁mod时要站在po上，即自己的位置和po位置重合，然后释放，效果更佳。
 # 关于多重field
+多重field方案的实施是为了利用少量的po创造出更大的field数目，获得更多的ap，是各位agent升级的最佳方案。
+
+根据field里的po不能向外link的原则，做多重field需要注意link的方向和顺序。
+
+简单的说，四个点最多可以连四个field，这样就形成了一个多重field。如果不注意顺序的话只能连接三个field。
+详细方法参考“绿军新人扫描贴”
+
 # 关于申请portal
 # 关于翻墙
 
