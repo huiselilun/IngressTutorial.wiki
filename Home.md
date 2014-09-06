@@ -85,17 +85,43 @@ https://support.google.com/ingress/answer/3066197?hl=zh-Hans&ref_topic=2799270
 
 # 关于翻墙
 想要玩ingress进行翻墙是必须具备的条件，翻墙的方法也有很多，下面从Android和IOS两个方面分别详细说明。
-
 ## 1 Android
 ### 方法一：fqrouter2
 fqrouter2是一个非常好用的且比较稳定的免费App，手机无需root（当然root了功能更全）。Google play商店地址：https://play.google.com/store/apps/details?id=fq.router2
 
 另赠送一个google play商店apk安装包下载地址，只需要将google play商店中的app网址输入即可下载apk安装包：http://apps.evozi.com/apk-downloader/
 ### 方法二：修改hosts文件
+用这种方法的前提是手机已root！
+
+将下载到的hosts文件粘贴到/system/etc/hosts，可以使用root explorer等文件管理App进行操作。
+
+Root explorer下载地址：https://play.google.com/store/apps/details?id=com.clearvisions.explorer
+
+
+完成后就可以愉快地游戏了。
+
+但是hosts不稳定，需要经常更换。如果不想手动更换，安装SmartHosts这个App可以自动更新hosts。
+
+SmartHosts下载地址：https://play.google.com/store/apps/details?id=mobi.smarthosts
+
 ### 方法三：Shadowsocks
+Shadorsocks Google Play商店地址：https://play.google.com/store/apps/details?id=com.github.shadowsocks
+
+
+可以购买Shadorsocks服务或者使用Shadorsocks公益账号：https://www.shadowsocks.net/
+
 ### 方法四：VPN
+首先得有一个VPN账号，有很多免费的和付费的。然后在手机上设置VPN就可以了。
+还是不会的话请点传送门https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#newwindow=1&q=android%20vpn%E8%AE%BE%E7%BD%AE
 ## 2 IOS
 ### 方法一：VPN
+同Android
+### 方法二：修改hosts文件
+用这种方法的前提是手机已越狱！并安装tsProtecter软件。
+将下载到的hosts文件粘贴到/etc，可以使用iFile等文件管理App进行操作。
+
+完成后就可以愉快地游戏了。但是hosts不稳定，需要经常更换。
+
 
 
 # 附录：
