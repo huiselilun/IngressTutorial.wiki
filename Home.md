@@ -111,7 +111,9 @@ Shadorsocks Google Play商店地址：https://play.google.com/store/apps/details
 可以购买Shadorsocks服务或者使用Shadorsocks公益账号：https://www.shadowsocks.net/
 
 ### 方法四：VPN
-首先得有一个VPN账号，有很多免费的和付费的。然后在手机上设置VPN就可以了。
+首先得有一个VPN账号，有很多免费的和付费的。**（需要临时VPN账号的可以到群里找Agent hackCN，大神主动帮助哦。）**
+
+然后在手机上设置VPN就可以了。
 还是不会的话请点传送门https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&es_th=1&ie=UTF-8#newwindow=1&q=android%20vpn%E8%AE%BE%E7%BD%AE
 ## 2 IOS
 ### 方法一：VPN
@@ -185,3 +187,18 @@ ap是固定值，不会因为物品等级高低、link距离长短，field的面
 为据点充电一次       10
 
 升级同伴的共振器       65
+
+# 声明
+本教程主要由Agent Kisukecats编写，Agent JeffHugh辅助编写。多谢Ingress帝都绿军吹水群各位Agents的大力支持和帮助。如文中有错误或不当之处，抑或您有些许想法内容可以分享，欢迎对文档进行修正、增补。
+
+群里不乏各种计算机高手，他们修行甚高，是我等所可望而不可及的。文中最后关于翻墙之术只是皮毛，如想深入了解，请关注各位大神博客。
+
+Agent SuperWang: http://superwang.me/
+
+Agent KasuganoHaruka: http://mrx.im/
+
+Agent hankCN: http://aa-v.com/
+
+Agent einverne: http://www.einverne.tk/
+
+
