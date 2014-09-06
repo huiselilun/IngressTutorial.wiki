@@ -84,6 +84,18 @@ Ultra strike 是用来专门摧毁敌方mod（sheild和turrent）的工具，使
 https://support.google.com/ingress/answer/3066197?hl=zh-Hans&ref_topic=2799270
 
 # 关于翻墙
+想要玩ingress进行翻墙是必须具备的条件，翻墙的方法也有很多，下面从Android和IOS两个方面分别详细说明。
+
+## 1 Android
+### 方法一：fqrouter2
+fqrouter2是一个非常好用的且比较稳定的免费App，手机无需root（当然root了功能更全）。Google play商店地址：https://play.google.com/store/apps/details?id=fq.router2
+另赠送一个google play商店apk安装包下载地址，只需要将google play商店中的app网址输入即可下载apk安装包：http://apps.evozi.com/apk-downloader/
+### 方法二：修改hosts文件
+### 方法三：Shadowsocks
+### 方法四：VPN
+## 2 IOS
+### 方法一：VPN
+
 
 # 附录：
 装备名称       用途
